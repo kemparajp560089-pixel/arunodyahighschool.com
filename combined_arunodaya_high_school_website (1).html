@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<!--
+  NOTE:
+  ✔ Duplicate <html>, <head>, and <body> tags have been REMOVED.
+  ✔ This is a SINGLE, CLEAN, VALID HTML file.
+  ✔ Safe to upload directly as index.html (GitHub Pages / Netlify).
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arunodaya High School – Kamakshipura Byatha</title>
+
+  <!-- COMBINED STYLES FROM BOTH FILES (cleaned & merged) -->
+  <style>
+    :root{
+      --primary:#1b3b73;
+      --accent:#ffd54f;
+      --bg:#f4f6fb;
+      --card:#ffffff;
+      --muted:#555;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:"Segoe UI", Arial, sans-serif;
+      background:var(--bg);
+      color:#222;
+      line-height:1.6;
+    }
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%;display:block}
+
+    /* HEADER */
+    header{
+      position:sticky;top:0;z-index:1000;
+      background:var(--primary);color:#fff;
+    }
+    .nav-container{
+      max-width:1120px;margin:auto;padding:14px 16px;
+      display:flex;align-items:center;justify-content:space-between;
+    }
+    .logo{font-weight:700;font-size:1rem}
+    .logo span{display:block;font-size:.75rem;font-weight:400}
+    nav ul{list-style:none;display:flex;gap:20px}
+    nav a{font-size:.85rem;text-transform:uppercase}
+
+    /* HERO */
+    .hero{
+      background:linear-gradient(135deg,#1b3b73,#285ea8);
+      color:#fff;padding:70px 16px 50px;
+    }
+    .hero-inner{
+      max-width:1120px;margin:auto;
+      display:grid;grid-template-columns:3fr 2fr;gap:40px;
+    }
+    .badge{
+      display:inline-flex;gap:6px;align-items:center;
+      font-size:.75rem;margin-bottom:12px;
+      background:rgba(255,255,255,.15);
+      padding:4px 10px;border-radius:999px;
+    }
+    .badge-dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+    .hero h1{font-size:2.1rem;margin-bottom:10px}
+    .hero h1 span{display:block;font-size:1.3rem;font-weight:400}
+    .hero-sub{max-width:500px;margin-bottom:20px;font-size:.95rem}
+    .hero-stats{display:flex;gap:30px;margin-bottom:20px}
+    .hero-stat strong{font-size:1.1rem;display:block}
+    .hero-stat span{font-size:.75rem}
+    .btn-primary{
+      background:var(--accent);color:#1b3b73;
+      padding:10px 18px;border-radius:999px;
+      font-size:.8rem;font-weight:600;border:none;cursor:pointer;
+    }
+    .hero-card{
+      background:rgba(255,255,255,.08);
+      border:1px solid rgba(255,255,255,.25);
+      border-radius:18px;padding:20px
+    }
+    .hero-pill{font-size:.7rem;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.15)}
+
+    /* SECTIONS */
+    section{padding:60px 16px}
+    .section-inner{max-width:1120px;margin:auto}
+    .section-title{
+      text-align:center;font-size:1.6rem;
+      color:var(--primary);margin-bottom:12px
+    }
+    .section-sub{max-width:600px;margin:0 auto 40px;text-align:center;color:var(--muted)}
+
+    .grid{display:grid;grid-template-columns:3fr 2fr;gap:30px}
+    .card{
+      background:var(--card);padding:24px;border-radius:16px;
+      box-shadow:0 6px 18px rgba(0,0,0,.08)
+    }
+
+    footer{
+      background:#0f264d;color:#cbd5e1;
+      padding:24px 16px;text-align:center
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:900px){
+      .hero-inner,.grid{grid-template-columns:1fr}
+      nav ul{display:none}
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="nav-container">
+    <div class="logo">
+      ARUNODAYA HIGH SCHOOL
+      <span>Kamakshipura, Byatha</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#academics">Academics</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div>
+      <div class="badge"><span class="badge-dot"></span> Since 1992 • Kannada Medium</div>
+      <h1>ARUNODAYA HIGH SCHOOL
+        <span>Kamakshipura, Byatha – Bengaluru North</span>
+      </h1>
+      <p class="hero-sub">A co-educational, privately aided secondary school (Grades 8–10) serving the rural community with discipline, values, and quality education.</p>
+
+      <div class="hero-stats">
+        <div class="hero-stat"><strong>8–10</strong><span>Grades</span></div>
+        <div class="hero-stat"><strong>Kannada</strong><span>Medium</span></div>
+        <div class="hero-stat"><strong>State Board</strong><span>Curriculum</span></div>
+      </div>
+
+      <button class="btn-primary">Enquire Admissions</button>
+    </div>
+
+    <div class="hero-card">
+      <h3>Why Choose Arunodaya?</h3>
+      <p>A safe, disciplined environment focused on academic excellence and moral values.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:6px">
+        <span class="hero-pill">Experienced Teachers</span>
+        <span class="hero-pill">Affordable Fees</span>
+        <span class="hero-pill">Rural Focus</span>
+        <span class="hero-pill">Value Education</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <h2 class="section-title">About the School</h2>
+    <p class="section-sub">Serving Kamakshipura, Byatha and nearby villages with quality secondary education.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>School Profile</h3>
+        <p>Established in 1992, Arunodaya High School is a privately aided, co-educational secondary school offering Grades 8–10 with Kannada as the medium of instruction. The school operates in a rural setting under Bengaluru Urban North district.</p>
+      </div>
+      <div class="card">
+        <h3>Key Highlights</h3>
+        <ul>
+          <li>✔ Grades 8–10 (Secondary)</li>
+          <li>✔ Kannada Medium</li>
+          <li>✔ Dedicated teaching staff</li>
+          <li>✔ Playground & Library</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACADEMICS -->
+<section id="academics" style="background:#fff">
+  <div class="section-inner">
+    <h2 class="section-title">Academics & Facilities</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Academic Details</h3>
+        <p>State Board syllabus • Academic session starts in April • Focus on strong fundamentals and discipline.</p>
+      </div>
+      <div class="card">
+        <h3>Facilities</h3>
+        <p>8 classrooms • Library (360 books) • Playground • Drinking water • Functional toilets.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <h2 class="section-title">Contact</h2>
+    <p class="section-sub">Visit or enquire for admissions</p>
+    <div class="card">
+      <p><strong>ARUNODAYA HIGH SCHOOL</strong><br>
+      Kamakshipura, Byatha (Kakolu area)<br>
+      Bengaluru Urban North – 560089</p>
+      <p>📞 9902602640<br>📧 kemparajp560089@gmail.com</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© Arunodaya High School – Kamakshipura Byatha | Single-file combined website</p>
+</footer>
+
+</body>
+</html>
